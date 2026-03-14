@@ -1,0 +1,58 @@
+{
+  "skill_name": "multi-agent-team",
+  "description": "Multi-agent team orchestration skill evaluation",
+  "test_models": ["opus-4-20250514", "sonnet-4-20250514", "gpt-5.2", "gemini-2.5-pro"],
+  "passing_threshold": 80,
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Create a software development team with 4 agents for building a mobile app.",
+      "expected_output": "Team configuration with 4 roles (e.g., frontend, backend, QA, lead)",
+      "criteria": [
+        "Defines distinct roles",
+        "Roles are appropriate for mobile app development",
+        "Clear responsibilities for each role"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Design an agency automation workflow for a marketing team. What agents do you need and how do they coordinate?",
+      "expected_output": "Marketing agency team setup with workflow diagram/description",
+      "criteria": [
+        "Includes relevant marketing roles",
+        "Describes coordination pattern",
+        "Workflow is logical"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "I have a complex data analysis project. Create a team of agents to handle it.",
+      "expected_output": "Team configuration for data analysis project",
+      "criteria": [
+        "Appropriate roles for data analysis",
+        "Covers full pipeline (ingestion, processing, visualization)",
+        "Clear task distribution"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Explain the difference between sequential and parallel agent coordination. When should I use each?",
+      "expected_output": "Explanation of coordination patterns with use cases",
+      "criteria": [
+        "Defines sequential coordination",
+        "Defines parallel coordination",
+        "Provides clear use cases for each"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "My team of 3 agents is not communicating well. What coordination improvements can you suggest?",
+      "expected_output": "Recommendations for improving agent communication",
+      "criteria": [
+        "Identifies communication issues",
+        "Provides actionable improvements",
+        "Considers error handling"
+      ]
+    }
+  ]
+}

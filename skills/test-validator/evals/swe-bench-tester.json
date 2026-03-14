@@ -1,0 +1,58 @@
+{
+  "skill_name": "swe-bench-tester",
+  "description": "SWE-bench automated testing skill evaluation",
+  "test_models": ["opus-4-20250514", "sonnet-4-20250514", "gpt-5.2", "gemini-2.5-pro"],
+  "passing_threshold": 80,
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "What is SWE-bench and how does it evaluate AI coding agents?",
+      "expected_output": "Explanation of SWE-bench benchmark and evaluation methodology",
+      "criteria": [
+        "Explains what SWE-bench is",
+        "Describes evaluation process",
+        "Mentions dataset characteristics"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Help me set up SWE-bench testing for evaluating Claude on Python issues.",
+      "expected_output": "Setup instructions or configuration for SWE-bench",
+      "criteria": [
+        "Provides clear setup steps",
+        "Mentions required dependencies",
+        "Includes basic configuration"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Compare the performance metrics between Claude and GPT-4 on SWE-bench. What should I look for?",
+      "expected_output": "Explanation of comparison metrics and what they indicate",
+      "criteria": [
+        "Lists relevant metrics (pass rate, time, tokens)",
+        "Explains what good performance looks like",
+        "Considers different issue types"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "My agent is failing most SWE-bench tests. How can I diagnose the failures?",
+      "expected_output": "Diagnostic approach for analyzing test failures",
+      "criteria": [
+        "Suggests failure categorization",
+        "Provides debugging steps",
+        "Recommends logging/monitoring"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Create a test report template for SWE-bench results that I can use for my experiments.",
+      "expected_output": "Test report template with relevant sections",
+      "criteria": [
+        "Includes key metrics",
+        "Has clear sections",
+        "Is actionable for improvements"
+      ]
+    }
+  ]
+}

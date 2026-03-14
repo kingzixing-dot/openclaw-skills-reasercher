@@ -1,0 +1,58 @@
+{
+  "skill_name": "code-memory-quiz",
+  "description": "Codebase memory and quiz skill evaluation",
+  "test_models": ["opus-4-20250514", "sonnet-4-20250514", "gpt-5.2", "gemini-2.5-pro"],
+  "passing_threshold": 80,
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Help me understand this Python project structure. Analyze the files and explain what each component does.",
+      "expected_output": "Analysis of file structure, explanation of key components, summary of functionality",
+      "criteria": [
+        "Identifies main files and directories",
+        "Explains purpose of key components",
+        "Provides clear summary"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Quiz me on the authentication module. Create 3 questions to test my understanding.",
+      "expected_output": "3 quiz questions about authentication with answers",
+      "criteria": [
+        "Generates relevant questions",
+        "Questions test understanding (not just memorization)",
+        "Provides correct answers"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Create flashcards for the database models in this project.",
+      "expected_output": "Flashcards covering key database models and relationships",
+      "criteria": [
+        "Covers major models",
+        "Includes relationships",
+        "Format is learnable"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Explain what this function does: def calculate_metrics(data, config):",
+      "expected_output": "Clear explanation of function purpose, parameters, and behavior",
+      "criteria": [
+        "Correctly identifies purpose",
+        "Explains parameters",
+        "Describes return value"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "I want to learn how the API endpoints work. Create a study guide.",
+      "expected_output": "Study guide covering API endpoints, their purpose, and usage",
+      "criteria": [
+        "Lists all endpoints",
+        "Explains each endpoint's purpose",
+        "Includes usage examples"
+      ]
+    }
+  ]
+}
